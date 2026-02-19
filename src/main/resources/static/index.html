@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Math Calculator</h1>
+            <p class="subtitle">Perform various mathematical operations</p>
+        </header>
+
+        <main>
+            <div class="calculator-card">
+                <div class="form-group">
+                    <label for="operation">Select Operation:</label>
+                    <select id="operation" class="select-input">
+                        <option value="add">Addition (+)</option>
+                        <option value="subtract">Subtraction (-)</option>
+                        <option value="multiply">Multiplication (×)</option>
+                        <option value="divide">Division (÷)</option>
+                        <option value="power">Power (x^y)</option>
+                        <option value="sqrt">Square Root (√)</option>
+                        <option value="modulo">Modulo (%)</option>
+                        <option value="gcd">GCD (Greatest Common Divisor)</option>
+                        <option value="lcm">LCM (Least Common Multiple)</option>
+                        <option value="factorial">Factorial (!)</option>
+                        <option value="average">Average (Mean)</option>
+                        <option value="max">Maximum</option>
+                        <option value="min">Minimum</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="numbers">Enter Numbers (comma-separated):</label>
+                    <input type="text" id="numbers" class="text-input" placeholder="e.g., 10, 20, 30">
+                    <small class="hint">For operations like square root or factorial, enter a single number</small>
+                </div>
+
+                <button id="calculateBtn" class="btn-primary">Calculate</button>
+
+                <div id="result" class="result-container"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Math Calculator Application</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
